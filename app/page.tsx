@@ -34,10 +34,10 @@ const socials: { icon: Icon; label: string; href: string }[] = [
 ];
 
 export default function Page() {
-  const targetDate = Date.now() + 14 * 24 * 60 * 60 * 1000;
+  const targetDate = Date.now() + 30 * 24 * 60 * 60 * 1000;
 
   return (
-    <main className="relative flex min-h-screen items-center justify-center overflow-hidden bg-[#050505] px-5 py-10 text-white">
+    <main className="relative flex h-screen items-center justify-center overflow-hidden bg-[#050505] px-5 text-white">
 
       {/* Red Glow */}
       <div className="absolute -top-40 -left-40 h-[450px] w-[450px] rounded-full bg-red-500/10 blur-[140px]" />

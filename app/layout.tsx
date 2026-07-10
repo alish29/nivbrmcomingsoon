@@ -19,27 +19,15 @@ const cormorant = Cormorant_Garamond({
   weight: ['400', '500', '600', '700'],
 })
 
+// app/layout.tsx
+
 export const metadata: Metadata = {
   title: 'nivbrm — Coming Soon',
   description:
     'Our centralized business relationship management and ticketing support portal is deploying soon. Sign up for early access.',
   generator: 'v0.app',
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: '/niv-logo.png', // Point directly to your single image file
   },
 }
 

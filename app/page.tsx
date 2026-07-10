@@ -43,11 +43,9 @@ export default function Page() {
       <div className="absolute -top-40 -left-40 h-[450px] w-[450px] rounded-full bg-red-500/10 blur-[140px]" />
       <div className="absolute -bottom-40 -right-40 h-[450px] w-[450px] rounded-full bg-red-500/10 blur-[140px]" />
 
-      {/* Main Card */}
+      <section className="relative z-10 w-full max-w-3xl rounded-[24px] border border-white/10 bg-white/[0.04] px-6 py-6 backdrop-blur-xl shadow-[0_0_80px_rgba(255,0,80,0.08)] sm:px-12">
 
-      <section className="relative z-10 w-full max-w-4xl rounded-[32px] border border-white/10 bg-white/[0.04] px-8 py-8 backdrop-blur-xl shadow-[0_0_80px_rgba(255,0,80,0.08)] sm:px-14">
-
-        <div className="flex flex-col items-center text-center">
+        <div className="flex flex-col items-center justify-between text-center">
 
           {/* Logo */}
 
@@ -55,19 +53,19 @@ export default function Page() {
   src="/niv-logo.png"
   alt="NIV BRM"
   fill={false}
-  width={95}
-  height={40}
+  width={85}
+  height={36}
   priority
-  className="h-10 w-auto"
+  className="h-8 w-auto"
  />
 
           {/* Badge */}
 
-          <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-red-500/20 bg-red-500/10 px-4 py-1.5">
+          <div className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-red-500/20 bg-red-500/10 px-3 py-1">
 
-            <Sparkles className="h-4 w-4 text-red-400" />
+            <Sparkles className="h-3.5 w-3.5 text-red-400" />
 
-            <span className="text-sm font-medium text-gray-300">
+            <span className="text-xs font-medium text-gray-300">
               NIV Support & BRM Club
             </span>
 
@@ -75,7 +73,7 @@ export default function Page() {
 
           {/* Heading */}
 
-          <h1 className="mt-6 text-4xl font-bold leading-none tracking-tight sm:text-6xl lg:text-7xl">
+          <h1 className="mt-3.5 text-3xl font-bold leading-none tracking-tight sm:text-5xl lg:text-6xl">
 
             <span>COMING </span>
 
@@ -89,19 +87,19 @@ export default function Page() {
 
           {/* Description */}
 
-          <p className="mt-6 max-w-xl text-base leading-7 text-gray-400">
+          <p className="mt-3.5 max-w-lg text-sm leading-6 text-gray-400">
   We're crafting a next-generation BRM & Business Relationship Management
   platform to help businesses manage customer relationships, automate support,
-  and drive meaningful growth—all from a single intelligent workspace.
+  and drive meaningful growth—all from a single workspace.
 </p>
 
-<p className="mt-5 text-base font-medium text-red-400">
+<p className="mt-2 text-sm font-medium text-red-400">
   Launching Soon • Be the first to experience it.
 </p>
 
           {/* Countdown */}
 
-          <div className="mt-10 w-full max-w-xl">
+          <div className="mt-5 w-full max-w-md">
 
             <CountdownTimer targetDate={targetDate} />
 
@@ -109,7 +107,7 @@ export default function Page() {
 
           {/* Notify */}
 
-          <div className="mt-10 w-full max-w-2xl">
+          <div className="mt-5 w-full max-w-lg">
 
             <NotifyForm />
 
